@@ -1,0 +1,8 @@
+*.pdf
+*.docx
+*.pem
+/data-849931bd-514f-406f-8d50-a77675af41bc-1780295051-91ff9e02-batch-0000
+.antigravitycli
+/backend
+/.github
+/k8s
